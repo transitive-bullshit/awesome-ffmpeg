@@ -48,6 +48,15 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 - [HyperFrames](https://github.com/heygen-com/hyperframes) - Open-source AI video editor and framework that renders HTML, CSS and JavaScript animations to MP4 by seeking each frame in headless Chrome and encoding with FFmpeg.
 
 
+## Go Lang
+
+- [go-ffmpeg](https://github.com/Paxx-RnD/go-ffmpeg) -  Go sdk for ffmpeg and ffprobe.
+
+## Docker & Github Actions
+
+- [nvenc-docker](https://github.com/HiWay-Media/nvenc-docker) - Docker with FFMPEG supports NVENC encoding
+
+
 ## Native
 
 - [ffmpeg-gl-transition](https://github.com/transitive-bullshit/ffmpeg-gl-transition) - FFmpeg filter for applying GLSL transitions between video streams ([gl-transitions](https://gl-transitions.com/)).
