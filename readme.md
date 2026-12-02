@@ -51,6 +51,7 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 ## Native
 
 - [ffmpeg-gl-transition](https://github.com/transitive-bullshit/ffmpeg-gl-transition) - FFmpeg filter for applying GLSL transitions between video streams ([gl-transitions](https://gl-transitions.com/)).
+- [CutVoke](https://github.com/frankShan001/CutVoke) - Local-first video editor built on FFmpeg where AI agents and people edit the same timeline over MCP, HTTP or CLI.
 
 
 ## Mobile
