@@ -11,6 +11,7 @@
 
 - [Docs](#docs)
 - [JavaScript](#javascript)
+- [Python](#python)
 - [Native](#native)
 - [Mobile](#mobile)
 - [Tutorials](#tutorials)
@@ -46,6 +47,11 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 - [ffparser](https://github.com/NiKlimenko/FFParser) - Parse input stream by frames directly into your code as a buffer.
 - [lottie-render](https://github.com/steven-panxd/lottie-render) - Converts Lottie animations to MP4 using Playwright and FFmpeg, as a library or self-hosted HTTP service.
 - [HyperFrames](https://github.com/heygen-com/hyperframes) - Open-source AI video editor and framework that renders HTML, CSS and JavaScript animations to MP4 by seeking each frame in headless Chrome and encoding with FFmpeg.
+
+
+## Python
+
+- [vedit](https://github.com/metiutek/editorvideo-ai) - Timeline video editor that an AI agent can drive over MCP, rendering every edit on a deterministic FFmpeg engine.
 
 
 ## Native
