@@ -67,6 +67,7 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 - [A Beginner's FFmpeg Cookbook](https://github.com/talwrii/ffmpeg-cookbook)
 - [FFmpeg Cookbook](https://ghassan-gaidi.github.io/ffmpeg-cookbook/?ref=specD2) - Task-first cookbook of tested ffmpeg one-liners (compress, trim, GIF, audio extraction).
 - [FFmpeg Cheatsheet for Video Automation](https://github.com/rendi-api/ffmpeg-cheatsheet)
+- [FFmpeg 16:9 to 9:16 Vertical Layout Recipes & Script](https://github.com/xxrenzhe/ai-video-clipper-benchmark) - MIT-licensed FFmpeg Python wrapper (`clip_vertical.py`) and filter_complex recipes for converting widescreen videos into vertical 9:16 clips (Title Bar, Blur Fill, Center Crop) without cropping slides or HUDs.
 
 
 ## Community
