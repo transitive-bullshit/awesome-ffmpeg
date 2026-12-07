@@ -32,6 +32,7 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 
 - [fluent-ffmpeg](https://github.com/fluent-ffmpeg/node-fluent-ffmpeg) - A fluent API to [FFmpeg](http://www.ffmpeg.org). If you only use one tool from this list, it should be this one.
 - [ffmpeg-probe](https://github.com/transitive-bullshit/ffmpeg-probe) - Wrapper around ffprobe for getting info about media files.
+- [hardsub-check-mcp](https://github.com/Nuco1231231321/hardsub-check-mcp) - Zero-dependency Node.js CLI & MCP server wrapping ffprobe/ffmpeg to detect soft vs burned-in video subtitles and generate lossless cleanup & 3-frame QA commands.
 - [ffmpeg-concat](https://github.com/transitive-bullshit/ffmpeg-concat) - Concats a list of videos together using FFmpeg with sexy OpenGL transitions.
 - [editly](https://github.com/mifi/editly) - Declarative video editing tool and library with slick animations and transitions.
 - [ffmpeg-generate-video-preview](https://github.com/transitive-bullshit/ffmpeg-generate-video-preview) - Generates an attractive image strip or GIF preview from a video.
