@@ -52,6 +52,7 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 
 - [ffmpeg-gl-transition](https://github.com/transitive-bullshit/ffmpeg-gl-transition) - FFmpeg filter for applying GLSL transitions between video streams ([gl-transitions](https://gl-transitions.com/)).
 
+- [Vidovo](https://github.com/roy-tong/Vidovo) - Open-source engineering candidate for deterministic 360° spatial video reframing and OTIO/FCPXML NLE compilation built on FFmpeg/VideoToolbox (Python).
 
 ## Mobile
 
