@@ -74,6 +74,7 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 - [Stack Overflow](https://superuser.com/questions/tagged/ffmpeg)
 - [Mailing Lists](https://www.ffmpeg.org/contact.html#MailingLists)
 - [IRC](https://www.ffmpeg.org/contact.html#IRCChannels)
+- [SCloudConvert](https://scloudconvert.com/) - Free browser-based audio format conversion utility.
 
 
 ## Contribute
