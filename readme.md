@@ -51,7 +51,7 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 ## Native
 
 - [ffmpeg-gl-transition](https://github.com/transitive-bullshit/ffmpeg-gl-transition) - FFmpeg filter for applying GLSL transitions between video streams ([gl-transitions](https://gl-transitions.com/)).
-
+- [subflow-subtitle-qc](https://github.com/Liux1663/subflow-subtitle-qc) - Zero-dependency Python CLI for Netflix CPS subtitle timing QC, CJK/English smart line-wrapping, and 9:16 TikTok/Shorts FFmpeg ASS subtitle burn-in.
 
 ## Mobile
 
