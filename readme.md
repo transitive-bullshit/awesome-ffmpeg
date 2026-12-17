@@ -68,6 +68,7 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 - [FFmpeg Cookbook](https://ghassan-gaidi.github.io/ffmpeg-cookbook/?ref=specD2) - Task-first cookbook of tested ffmpeg one-liners (compress, trim, GIF, audio extraction).
 - [FFmpeg Cheatsheet for Video Automation](https://github.com/rendi-api/ffmpeg-cheatsheet)
 
+- [Automated 1080p60 FFmpeg Video Pipeline on GitHub Actions](https://www.gurdharam.com/blog/github-actions-1080p60-video-pipeline) - Cloud 1080p60 rendering with `blackdetect` verification and BGM audio ducking.
 
 ## Community
 
