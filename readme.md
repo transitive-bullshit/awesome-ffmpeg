@@ -51,6 +51,7 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 ## Native
 
 - [ffmpeg-gl-transition](https://github.com/transitive-bullshit/ffmpeg-gl-transition) - FFmpeg filter for applying GLSL transitions between video streams ([gl-transitions](https://gl-transitions.com/)).
+- [reel-cli](https://github.com/ParthJadhav/reel-cli) - Create vertical MP4 videos from folders of photos and clips with transitions, collages and audio mixing.
 
 
 ## Mobile
