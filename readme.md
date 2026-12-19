@@ -54,6 +54,7 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 - [ffmpeg-python](https://github.com/kkroening/ffmpeg-python) - Python bindings for FFmpeg with support for complex filtering.
 - [PyAV](https://github.com/PyAV-Org/PyAV) - Pythonic bindings for FFmpeg's libraries, with direct access to containers, streams, packets and frames.
 - [ffmpeg-normalize](https://github.com/slhck/ffmpeg-normalize) - Audio loudness normalization with FFmpeg, including EBU R128.
+- [Rushes](https://github.com/jordanallenlewis/rushes) - AI video editor that runs FFmpeg and local models on your own machine, with transcript-based cuts you can review and an editable timeline.
 
 
 ## Native
