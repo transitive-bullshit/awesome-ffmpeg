@@ -46,6 +46,7 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 - [ffparser](https://github.com/NiKlimenko/FFParser) - Parse input stream by frames directly into your code as a buffer.
 - [lottie-render](https://github.com/steven-panxd/lottie-render) - Converts Lottie animations to MP4 using Playwright and FFmpeg, as a library or self-hosted HTTP service.
 - [HyperFrames](https://github.com/heygen-com/hyperframes) - Open-source AI video editor and framework that renders HTML, CSS and JavaScript animations to MP4 by seeking each frame in headless Chrome and encoding with FFmpeg.
+- [Take](https://github.com/danikaze/take) - Cross-platform desktop application for inspecting, editing and extracting media tracks, with waveform-based subtitle synchronization.
 
 
 ## Native
