@@ -51,6 +51,7 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 ## Native
 
 - [ffmpeg-gl-transition](https://github.com/transitive-bullshit/ffmpeg-gl-transition) - FFmpeg filter for applying GLSL transitions between video streams ([gl-transitions](https://gl-transitions.com/)).
+- [retina](https://github.com/ohernandezdev/retina) - FFmpeg-compatible video CLI for AI agents with contact sheets, scene scans and native-resolution crops.
 
 
 ## Mobile
