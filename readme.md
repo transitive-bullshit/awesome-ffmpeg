@@ -67,6 +67,7 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 - [A Beginner's FFmpeg Cookbook](https://github.com/talwrii/ffmpeg-cookbook)
 - [FFmpeg Cookbook](https://ghassan-gaidi.github.io/ffmpeg-cookbook/?ref=specD2) - Task-first cookbook of tested ffmpeg one-liners (compress, trim, GIF, audio extraction).
 - [FFmpeg Cheatsheet for Video Automation](https://github.com/rendi-api/ffmpeg-cheatsheet)
+- [Arcmira FFmpeg Audio Extraction](https://arcmira.com/speech-glossary/captions/ffmpeg-audio-extraction) - Interactive FFmpeg and yt-dlp audio extraction command builder and flag reference for 16 kHz PCM, FLAC, Opus, and loudnorm pipelines (free, no login).
 
 
 ## Community
