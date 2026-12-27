@@ -2,9 +2,10 @@
 
 > [FFmpeg](http://ffmpeg.org) is a cross-platform solution to record, convert and stream audio and video.
 
- 
- 
- 
+<p align="center">
+  <img width="400" src="https://cdn.rawgit.com/transitive-bullshit/awesome-ffmpeg/master/ffmpeg-logo.svg">
+</p>
+
 
 ## Contents
 
@@ -15,6 +16,7 @@
 - [Tutorials](#tutorials)
 - [Community](#community)
 
+
 ## Docs
 
 FFmpeg's official docs are notoriously difficult for beginners to understand due to the scope and complexity of FFmpeg's capabilities. With that being said, they're still very useful as a reference.
@@ -24,6 +26,7 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 - [Man page](https://man.cx/ffmpeg) - Official FFmpeg man page.
 - [Wiki & Bug Tracker](https://trac.ffmpeg.org) - Lots of great info on here.
 - [CLI flags](https://github.com/transitive-bullshit/ffmpeg-cli-flags/blob/master/readme.md) - A comprehensive list of all FFmpeg commandline flags. Really useful for searching random flags that you come across in the wild.
+
 
 ## JavaScript
 
@@ -42,16 +45,20 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 - [tangerine](https://github.com/niftylettuce/tangerine) - Webcam streaming service using Node.js, FFmpeg, WebSockets, and Lad.
 - [ffparser](https://github.com/NiKlimenko/FFParser) - Parse input stream by frames directly into your code as a buffer.
 - [lottie-render](https://github.com/steven-panxd/lottie-render) - Converts Lottie animations to MP4 using Playwright and FFmpeg, as a library or self-hosted HTTP service.
+- [HyperFrames](https://github.com/heygen-com/hyperframes) - Open-source AI video editor and framework that renders HTML, CSS and JavaScript animations to MP4 by seeking each frame in headless Chrome and encoding with FFmpeg.
+
 
 ## Native
 
 - [ffmpeg-gl-transition](https://github.com/transitive-bullshit/ffmpeg-gl-transition) - FFmpeg filter for applying GLSL transitions between video streams ([gl-transitions](https://gl-transitions.com/)).
 - [subflash](https://github.com/krisnaaroraa-cpu/subflash) - Burns word-by-word animated captions from an SRT onto a video using libass and ffmpeg only.
 
+
 ## Mobile
 
 - [simplest ffmpeg mobile](https://github.com/leixiaohua1020/simplest_ffmpeg_mobile) - FFmpeg examples for Android and iOS.
 - [ijkplayer](https://github.com/Bilibili/ijkplayer) - Android / iOS video player based on FFmpeg.
+
 
 ## Tutorials
 
@@ -62,15 +69,18 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 - [FFmpeg Cookbook](https://ghassan-gaidi.github.io/ffmpeg-cookbook/?ref=specD2) - Task-first cookbook of tested ffmpeg one-liners (compress, trim, GIF, audio extraction).
 - [FFmpeg Cheatsheet for Video Automation](https://github.com/rendi-api/ffmpeg-cheatsheet)
 
+
 ## Community
 
 - [Stack Overflow](https://superuser.com/questions/tagged/ffmpeg)
 - [Mailing Lists](https://www.ffmpeg.org/contact.html#MailingLists)
 - [IRC](https://www.ffmpeg.org/contact.html#IRCChannels)
 
+
 ## Contribute
 
 Contributions welcome! Please read the [contributing guideline](contributing.md) first.
+
 
 ## License
 
@@ -78,4 +88,4 @@ Contributions welcome! Please read the [contributing guideline](contributing.md)
 
 To the extent possible under law, [Travis Fischer](https://github.com/transitive-bullshit) has waived all copyright and related or neighboring rights to this work.
 
-Support my OSS work by following me on twitter 
+Support my OSS work by <a href="https://twitter.com/transitive_bs">following me on twitter <img src="https://storage.googleapis.com/saasify-assets/twitter-logo.svg" alt="twitter" height="24px" align="center"></a>
