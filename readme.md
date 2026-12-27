@@ -51,6 +51,7 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 ## Native
 
 - [ffmpeg-gl-transition](https://github.com/transitive-bullshit/ffmpeg-gl-transition) - FFmpeg filter for applying GLSL transitions between video streams ([gl-transitions](https://gl-transitions.com/)).
+- [subflash](https://github.com/krisnaaroraa-cpu/subflash) - Burns word-by-word animated captions from an SRT onto a video using libass and ffmpeg only.
 
 
 ## Mobile
