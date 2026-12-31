@@ -46,6 +46,7 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 - [ffparser](https://github.com/NiKlimenko/FFParser) - Parse input stream by frames directly into your code as a buffer.
 - [lottie-render](https://github.com/steven-panxd/lottie-render) - Converts Lottie animations to MP4 using Playwright and FFmpeg, as a library or self-hosted HTTP service.
 - [HyperFrames](https://github.com/heygen-com/hyperframes) - Open-source AI video editor and framework that renders HTML, CSS and JavaScript animations to MP4 by seeking each frame in headless Chrome and encoding with FFmpeg.
+- [ReelKit Studio](https://github.com/thedestructorrrr/reelkit-studio) - Local reel editor that cuts silences, adds word-by-word captions and renders vertical videos with FFmpeg, from a browser panel or Claude Code.
 
 
 ## Native
