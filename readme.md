@@ -51,6 +51,7 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 ## Native
 
 - [ffmpeg-gl-transition](https://github.com/transitive-bullshit/ffmpeg-gl-transition) - FFmpeg filter for applying GLSL transitions between video streams ([gl-transitions](https://gl-transitions.com/)).
+- [framotion](https://github.com/samiarif02/framotion) - Command-line tool and MCP server for making videos with AI agents, which uses FFmpeg to check each finished file for black or frozen picture, flashing, loudness and silence.
 
 
 ## Mobile
