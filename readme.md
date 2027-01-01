@@ -51,6 +51,7 @@ FFmpeg's official docs are notoriously difficult for beginners to understand due
 ## Native
 
 - [ffmpeg-gl-transition](https://github.com/transitive-bullshit/ffmpeg-gl-transition) - FFmpeg filter for applying GLSL transitions between video streams ([gl-transitions](https://gl-transitions.com/)).
+- [PostyFrames](https://github.com/xhusnain/postyframes) - Renders one HTML file to video in Rust, without a browser, and uses FFmpeg for encoding, sound and video clips.
 
 
 ## Mobile
